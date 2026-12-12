@@ -1,0 +1,11 @@
+# per-board settings and secrets - never published
+config_local.py
+*.local
+.env
+venv/
+__pycache__/
+*.pyc
+*.bak
+*.patch
+*.log
+.yahoo_scoreboard_tokens/
