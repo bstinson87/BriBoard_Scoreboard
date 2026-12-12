@@ -1,0 +1,14 @@
+[Unit]
+Description=Scoreboard first-boot setup (name + SSH keys)
+ConditionPathExists=!/var/lib/scoreboard/firstboot_done
+DefaultDependencies=no
+After=local-fs.target
+Before=network-pre.target ssh.service avahi-daemon.service NetworkManager.service wifi-setup.service scoreboard.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/scoreboard-firstboot.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

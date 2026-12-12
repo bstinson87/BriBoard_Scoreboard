@@ -1,0 +1,15 @@
+[Unit]
+Description=Fantasy/Sports LED Scoreboard
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=@DIR@
+ExecStart=@DIR@/venv/bin/python3 @DIR@/main.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

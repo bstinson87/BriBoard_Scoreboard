@@ -1,0 +1,23 @@
+# YOUR SETTINGS for this board. Copy to config_local.py (the installer does this
+# for you). Updates never touch config_local.py. This file is run inside
+# config.py, so you only write the things that differ from the defaults.
+
+# --- Panel layout (defaults: ONE 64x32 panel) ---
+# MATRIX_CONFIG.update({"chain_length": 5, "gpio_slowdown": 3, "brightness": 60})
+
+# --- 6 panels on the Adafruit TRIPLE Matrix Bonnet (3 chains of 2 panels) ---
+# MATRIX_CONFIG.update({"chain_length": 2, "parallel": 3, "hardware_mapping": "regular", "gpio_slowdown": 3})
+# PARALLEL_AS_STRIP = True   # keeps the software drawing one long 384x32 strip
+
+# --- Yahoo fantasy ---
+# YAHOO_CONSUMER_KEY = "..."
+# YAHOO_CONSUMER_SECRET = "..."
+# YAHOO_LEAGUES = [
+#     {"name": "My League", "league_id": "123456", "game_code": "nfl", "season": 2026},
+# ]
+
+# --- ESPN fantasy ---
+# ESPN_LEAGUE.update({"name": "My League", "league_id": 123456, "swid": "{...}", "espn_s2": "..."})
+
+# --- Favourite teams (also editable from the web page) ---
+# FAVORITE_TEAMS.update({"nfl": ["KC"], "mens-college-basketball": ["CREI"]})
